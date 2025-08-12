@@ -1,0 +1,101 @@
+location_id,location_name,zone,latitude,longitude,IS_Missing_values
+1,Gandhipuram Junction,West,76.6944585,-159.486658,OK
+2,Lakshmi Mills Signal,East,83.0823025,-107.212174,OK
+3,Avinashi Road Signal,South,-36.523508,-95.772183,OK
+4,Peelamedu Signal,West,-11.097478,-104.669051,OK
+5,Hope College Signal,South,21.3747785,-12.081088,OK
+6,PSG Tech Signal,East,-80.661221,73.670827,OK
+7,Singanallur Junction,West,-86.5069935,62.88857,OK
+8,Ondipudur Signal,East,21.37335,57.788321,OK
+9,Ukkadam Signal,North,-44.317475,139.646846,OK
+10,Town Hall Signal,North,-32.3897135,-13.376994,OK
+11,RS Puram Signal,South,-69.184202,158.229979,OK
+12,Sai Baba Colony Signal,East,-8.2046765,-165.916255,OK
+13,Ganapathy Signal,West,-50.7777465,16.603712,OK
+14,Kavundampalayam Junction,South,-42.3162605,-15.368207,OK
+15,Saravanampatti Signal,East,37.2151655,0.08716,OK
+16,Koundampalayam Signal,South,-16.3112315,-19.11179,OK
+17,Sundarapuram Signal,South,-14.062657,134.055642,OK
+18,Selvapuram Signal,North,-49.457212,-11.457184,OK
+19,Kalapatti Signal,East,-88.288535,120.15671,OK
+20,Thudiyalur Signal,North,-41.939427,174.678777,OK
+21,Kurumbapalayam Signal,East,38.3903495,65.547825,OK
+22,Race Course Signal,West,-30.7848115,-105.244469,OK
+23,Varadarajapuram Signal,South,21.288419,-68.857873,OK
+24,Vellalore Junction,West,30.541156,95.759289,OK
+25,Peelamedu Junction,West,-22.0699905,38.388816,OK
+26,Tatabad Signal,West,34.715865,-20.495457,OK
+27,Nanjappa Road Junction,East,40.939967,63.703408,OK
+28,Coimbatore Railway Station Signal,North,30.2217885,19.900672,OK
+29,Kuniyamuthur Signal,West,-31.2662955,8.389758,OK
+30,Podanur Signal,South,36.4360985,-165.315966,OK
+31,Sathyamangalam Road Signal,East,8.010195,-41.5526,OK
+32,Pappanaickenpalayam Signal,South,-55.136242,-9.879743,OK
+33,Tidel Park Junction,North,75.1678105,-93.305431,OK
+34,Perur Signal,South,-76.53085,132.720163,OK
+35,Selvapuram Junction,West,-68.448031,-108.744211,OK
+36,Siruvani Road Junction,East,-83.1369925,83.610444,OK
+37,Kothandaraman Nagar Signal,North,-25.4749075,109.362129,OK
+38,Pudhukadu Signal,East,-49.5149555,-50.676071,OK
+39,PSG College Junction,North,-26.438746,119.137467,OK
+40,Tidel Park Signal,North,-26.437222,-84.363422,OK
+41,Singanallur Bypass Signal,South,-28.3877545,-165.101621,OK
+42,Kurichi Junction,East,-69.481065,-54.866348,OK
+43,Mettupalayam Road Junction,South,63.6036225,89.902628,OK
+44,Peelamedu Bypass Signal,East,45.6945505,-36.583893,OK
+45,Ramanathapuram Junction,North,-21.699082,8.569581,OK
+46,Vadavalli Signal,West,70.8254875,-117.956098,OK
+47,Puliakulam Signal,West,83.9164275,114.424495,OK
+48,Townhall Junction,South,78.1476415,163.465135,OK
+49,Airport Road Signal,South,16.2526515,155.798454,OK
+50,GN Mills Junction,West,-75.7836125,-4.896338,OK
+51,Park Gate Signal,South,-55.007401,-47.790524,OK
+52,Fun Republic Signal,West,23.941762,-71.761659,OK
+53,Goldwins Signal,South,-80.45167,-164.400144,OK
+54,Sungam Junction,North,25.6652295,58.958229,OK
+55,Hopes Signal,East,9.9124915,-160.309952,OK
+56,Brookefields Signal,East,13.714108,90.579793,OK
+57,Marudhamalai Road Signal,South,-63.0841745,-95.564659,OK
+58,Vadavalli Junction,West,76.4193995,8.405955,OK
+59,Uppilipalayam Signal,South,27.5871305,20.239015,OK
+60,Sowripalayam Signal,East,-73.716365,-129.075069,OK
+61,Edayarpalayam Junction,West,-40.7966665,9.175617,OK
+62,VOC Park Signal,East,-74.9796855,81.344539,OK
+63,Kovaipudur Junction,West,-0.608157,-129.269713,OK
+64,Ramanathapuram Signal,West,-88.4930615,171.24226,OK
+65,Lawley Road Junction,North,-33.3463985,-4.357931,OK
+66,Nehru Stadium Signal,South,-0.6843755,80.288155,OK
+67,Codissia Junction,East,77.8656255,78.461783,OK
+68,Telungupalayam Signal,East,48.9437045,113.346373,OK
+69,Goundampalayam Signal,North,27.5301695,-156.83869,OK
+70,CMCH Signal,West,59.916807,-140.003142,OK
+71,Madukkarai Junction,South,19.3262975,-153.340627,OK
+72,Neelambur Signal,West,-29.0686145,133.584143,OK
+73,Saibaba Colony Junction,North,-83.0063895,-120.274059,OK
+74,Chinniyampalayam Signal,South,-73.1788445,-69.794917,OK
+75,Red Fields Signal,East,58.107147,-94.099122,OK
+76,Saravanampatti Junction,North,16.702439,-127.529293,OK
+77,Rathinapuri Signal,South,-70.0292525,16.191191,OK
+78,KG Chavadi Junction,East,43.8627335,75.780334,OK
+79,Peelamedupudur Signal,West,26.7978535,-83.16009,OK
+80,Malumichampatti Junction,North,-71.8099415,107.36239,OK
+81,Kuniamuthur Junction,East,26.768232,-178.841997,OK
+82,Madhukarai Road Signal,West,-38.553616,-69.174805,OK
+83,Thomas Park Signal,South,19.160116,-64.887379,OK
+84,Peelamedu Market Signal,West,-14.055814,-69.118385,OK
+85,Kamaraj Road Junction,East,-76.953324,-56.505236,OK
+86,North Coimbatore Signal,West,-71.819469,32.949912,OK
+87,Cheran Ma Nagar Signal,East,-12.0349305,78.261013,OK
+88,Mettupalayam Bus Stand Signal,East,-51.706576,-174.160098,OK
+89,Kannampalayam Signal,West,-8.448562,-111.577947,OK
+90,Kannappa Nagar Signal,South,62.2760545,89.0511,OK
+91,Vilankurichi Signal,South,45.175009,-139.308898,OK
+92,CMC Hospital Signal,North,-71.6944955,64.028093,OK
+93,Bharathi Park Signal,North,36.154113,149.634532,OK
+94,Sivananda Colony Signal,West,39.003187,-96.57774,OK
+95,Rajalakshmi Mills Signal,West,-66.782511,73.336135,OK
+96,Saravanampatty Junction,South,-67.2470525,-140.446543,OK
+97,GV Residency Signal,North,10.7592875,115.663124,OK
+98,Cheran Ma Nagar Junction,East,-3.0468825,141.828857,OK
+99,Thadagam Road Signal,North,5.8726145,-140.363311,OK
+100,Aathupalam Junction,West,-36.6621045,110.595223,OK
